@@ -12,7 +12,7 @@ async function start() {
                 const code = await sock.requestPairingCode(phoneNumber);
                 console.log('PAIRING CODE YAKO NI: ' + code);
             } catch (e) { console.log('Error pairing:', e.message); }
-        }, 3000);
+        }, 8000);
     }
 
     sock.ev.on('connection.update', (u) => {
